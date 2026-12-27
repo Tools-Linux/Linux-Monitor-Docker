@@ -1,0 +1,8 @@
+{
+  "id": "docker-monitor",
+  "name": "Linux-Monitor Docker",
+  "version": "v1.0.0",
+  "category": "Conteneurs",
+  "repo": "Tools-Linux/Linux-Monitor-Docker",
+  "description": "Supervision temps réel des conteneurs Docker (CPU, RAM, ports, états), contrôle Start/Stop/Restart et consultation des logs en direct depuis Linux-Monitor."
+}
