@@ -1,16 +1,18 @@
 # Linux-Monitor Docker
 
-Module officiel **Tools-Linux** pour superviser et piloter vos conteneurs **Docker** directement depuis **Linux-Monitor**.
+> 🇫🇷 **Français** : [Lire la documentation en français (README.fr.md)](README.fr.md)
 
-## Fonctionnalités
+Official **Tools-Linux** module to monitor and manage your **Docker** containers directly from **[Linux-Monitor](https://github.com/Tools-Linux/Linux-Monitor-Dashboard)**.
 
-- **Détection automatique** de Docker et de sa version.
-- **Vue temps réel des conteneurs** : état (`running`, `exited`, `restarting`), image, ports exposés, consommation **CPU %** et **RAM** (`docker stats --no-stream`).
-- **Actions sécurisées en 1 clic** : Démarrer, Arrêter, Redémarrer un conteneur (toutes les actions sont enregistrées dans le **Journal d'audit**).
-- **Consultation des logs en direct** : lecteur intégré (`docker logs --tail 150`).
-- **Installation 1 clic** depuis l'onglet **Modules** (ou l'assistant de premier démarrage) de **Linux-Monitor**.
+## Features
 
-## Installation manuelle (CLI)
+- **Automatic detection** of Docker and its version.
+- **Real-time container overview**: state (`running`, `exited`, `restarting`), image, exposed ports, **CPU %** and **RAM** usage (`docker stats --no-stream`).
+- **One-click secure actions**: Start, Stop, Restart a container (all actions are logged in the **Audit Log**).
+- **Live log viewer**: built-in container log reader (`docker logs --tail 150`).
+- **One-click installation** from the **Modules** tab (or first-time setup wizard) of **Linux-Monitor**.
+
+## Manual Installation (CLI)
 
 ```bash
 git clone https://github.com/Tools-Linux/Linux-Monitor-Docker.git
@@ -18,8 +20,12 @@ cd Linux-Monitor-Docker
 sudo bash install.sh --install
 ```
 
-## Sécurité
+## Security
 
-- Validation stricte des identifiants/noms de conteneurs (`^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$`).
-- Aucune interpolation shell (`ProcessStartInfo.ArgumentList`).
-- Bloqué automatiquement en mode Node **Lecture seule strict**.
+- Strict validation of container IDs/names (`^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$`).
+- Zero shell interpolation (`ProcessStartInfo.ArgumentList`).
+- Automatically blocked in strict **Read-Only** Multi-Node mode.
+
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md) before opening a Pull Request or reporting an issue.
