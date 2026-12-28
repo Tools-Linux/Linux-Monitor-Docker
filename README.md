@@ -29,3 +29,8 @@ sudo bash install.sh --install
 ## Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md) before opening a Pull Request or reporting an issue.
+---
+
+## License
+
+Copyright © 2026 **Tools-Linux**. Licensed under the [MIT License](LICENSE).
